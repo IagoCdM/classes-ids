@@ -1,0 +1,8 @@
+.coluna{
+    margin: 20px;
+    border-style: dotted;
+    background-color:#0059ff;
+}
+ul{
+    display: flex;
+}
